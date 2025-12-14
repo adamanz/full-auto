@@ -1,0 +1,19 @@
+{
+  "mcpServers": {
+    "automation": {
+      "command": "bun",
+      "args": ["run", "~/automation-mcp/index.ts", "--stdio"]
+    },
+    "Parallel-search-mcp": {
+      "type": "http",
+      "url": "https://search-mcp.parallel.ai/mcp",
+      "headers": {
+        "Authorization": "Bearer YOUR_PARALLEL_API_KEY_HERE"
+      }
+    },
+    "notion": {
+      "command": "npx",
+      "args": ["-y", "@notionhq/notion-mcp-server"]
+    }
+  }
+}
